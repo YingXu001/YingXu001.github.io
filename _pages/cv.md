@@ -86,5 +86,5 @@ redirect_from:
 - CSE 412A Introduction to AI (FL 2023, FL 2022) Instructor: [Professor Athena Tabakhi](https://engineering.wustl.edu/faculty/Athena-Tabakhi.html)
 
 # Academic Service
-- **Journal Reviewer:** *BMC Psychiatry*, *Computers in Biology and Medicine*, *Intelligent Medicine*, *Science Translational Medicine*
+- **Journal Reviewer:** *Nature Progress Brain Health*, *BMC Psychiatry*, *Computers in Biology and Medicine*, *Intelligent Medicine*, *Science Translational Medicine*, *Brain Communications*
 - **Conference Reviewer:** [IEEE ISBI 2024](https://biomedicalimaging.org/2024/)
