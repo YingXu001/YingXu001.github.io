@@ -16,6 +16,12 @@ redirect_from:
 
 Hello! I’m Ying Xu (Fiona), currently a Bioinformatist at Washington University in St. Louis School of Medicine. I received my Master of Science in Computer Science from WashU and have more than eight years of experience in artificial intelligence.
 
+<span style="display:inline-flex; align-items:center; gap:8px; padding:6px 16px; border:1px solid rgba(128,128,128,0.45); border-radius:999px; font-size:0.9em;">
+  <span style="width:8px; height:8px; border-radius:50%; background:#e5484d;"></span>
+  PhD Applicant · <strong>Fall 2027</strong>
+</span>
+
+
 ### 🔬 Research Domains
 
 - **AI for Medicine** — [*Nature Medicine* 2026](https://www.nature.com/articles/s41591-026-04303-y), [*Nature Medicine* 2025](https://www.nature.com/articles/s41591-025-03833-1), [*Nature Aging* 2025](https://www.nature.com/articles/s43587-025-00872-8), [*Alzheimer's and Dementia* 2026](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.71420), [*Neuron* 2026](https://www.cell.com/neuron/fulltext/S0896-6273(26)00140-6)
